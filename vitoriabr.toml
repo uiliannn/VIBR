@@ -1,0 +1,6 @@
+# Configuração local do VitoriaBR (git-ignored)
+[paths]
+game_dir = ''
+cache_dir = 'G:\vitoriabr01\vitoriabr\cache'
+data_dir = 'G:\vitoriabr01\vitoriabr\dados'
+test_titles = []

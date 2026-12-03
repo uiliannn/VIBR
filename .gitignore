@@ -1,0 +1,16 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Local launcher runtime config and logs
+VitoriaBR-launcher.toml
+*.log
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
